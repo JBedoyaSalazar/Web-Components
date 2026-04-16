@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Elements</title>
+</head>
+
+<body>
+
+    <my-element>
+        <span slot="title">Soy el titulo desde el compontente 1</span>
+        <span slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+    <my-element class="blue">
+        <span slot="title">Soy el titulo desde el compontente 2</span>
+        <span slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+    <my-element yellow>
+        <span slot="title">Soy el titulo desde el compontente 3</span>
+        <span slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+    <article class="card">
+        <my-element yellow>
+            <span slot="title">Soy el titulo desde el compontente 3</span>
+            <span slot="parrafo">Soy el parrafo</span>
+        </my-element>
+    </article>
+
+    <script type="module" src="./my-element.js"></script>
+</body>
+
+</html>

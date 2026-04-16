@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Properties</title>
+    <style>
+        my-element{
+            --primary-color: gray;
+            --secondary-color: rgb(101, 83, 83);
+            --heading-primary: 40px
+        }
+
+        .second{
+            --primary-color: rgba(190, 86, 86, 0.294);
+            --secondary-color: rgba(146, 140, 225, 0.302);
+        }
+
+        .third{
+            --heading-secondary: 10px
+        }
+    </style>
+</head>
+
+<body>
+
+    <my-element>
+        <span slot="title">Soy el titulo desde el compontente 1</span>
+        <span class="text" slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+    <my-element class="second">
+        <span slot="title">Soy el titulo desde el compontente 1</span>
+        <span class="text" slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+    <my-element class="third">
+        <span slot="title">Soy el titulo desde el compontente 1</span>
+        <span class="text" slot="parrafo">Soy el parrafo</span>
+    </my-element>
+
+
+    <script type="module" src="./my-element.js"></script>
+</body>
+
+</html>
